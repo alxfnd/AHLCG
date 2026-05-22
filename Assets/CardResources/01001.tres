@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="InvestigatorCard" format=3 uid="uid://cr0ivw2yflv8w"]
+
+[ext_resource type="Texture2D" uid="uid://5o8i1h1rtmg1" path="res://Assets/Images/01001.png" id="1_uni5d"]
+[ext_resource type="Texture2D" uid="uid://deg4vsl2xfo2k" path="res://Assets/Images/01001b.png" id="2_plyy0"]
+[ext_resource type="Script" uid="uid://7nh4ii6bu0sj" path="res://Scripts/CardClasses/investigator_card.gd" id="3_8wmwq"]
+
+[resource]
+script = ExtResource("3_8wmwq")
+code = "01001"
+type = 6
+name = "Roland Banks"
+card_image = ExtResource("1_uni5d")
+card_image_back = ExtResource("2_plyy0")
+metadata/_custom_type_script = "uid://clxxbxqw7ryaa"

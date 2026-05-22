@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://cukwhibxidj76"]
+
+[ext_resource type="Script" uid="uid://cavsbi0i3hlne" path="res://Scripts/card_viewer.gd" id="1_8qr67"]
+[ext_resource type="Script" uid="uid://drvk0op7b44uk" path="res://Scripts/card_data.gd" id="2_8qr67"]
+
+[node name="CardViewer" type="Node2D" unique_id=1710185975]
+script = ExtResource("1_8qr67")
+
+[node name="ItemList" type="ItemList" parent="." unique_id=2016084193]
+offset_right = 309.0
+offset_bottom = 644.0
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1225293962]
+offset_left = 421.0
+offset_top = 96.0
+offset_right = 661.0
+offset_bottom = 448.0
+
+[node name="CardData" type="Node" parent="." unique_id=945522336]
+script = ExtResource("2_8qr67")
+
+[connection signal="item_selected" from="ItemList" to="." method="_on_item_list_item_selected"]

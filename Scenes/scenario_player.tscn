@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://cql2xa064ukhr"]
+
+[ext_resource type="Script" uid="uid://dwmfuq8alw12c" path="res://Scripts/scenario_player.gd" id="1_wooia"]
+
+[node name="ScenarioPlayer" type="Node2D" unique_id=1981775286]
+script = ExtResource("1_wooia")
+
+[node name="ScenarioBoard" type="CanvasLayer" parent="." unique_id=1696571432]
+
+[node name="HBoxContainer" type="HBoxContainer" parent="ScenarioBoard" unique_id=1316911502]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -20.0
+offset_right = 20.0
+offset_bottom = 40.0
+grow_horizontal = 2
+size_flags_horizontal = 4
+size_flags_vertical = 0
+
+[node name="Investigator" type="CanvasLayer" parent="." unique_id=1830765011]
+
+[node name="PlayArea" type="CanvasLayer" parent="." unique_id=1599935333]
