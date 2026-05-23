@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="LocationCard" format=3 uid="uid://cq4ifxw5o11ij"]
+
+[ext_resource type="Texture2D" uid="uid://52woa67xy4oj" path="res://Assets/Images/01112.jpg" id="1_0yg1g"]
+[ext_resource type="Texture2D" uid="uid://djdv3sd2bi0rh" path="res://Assets/Images/01112b.png" id="2_7y22l"]
+[ext_resource type="Script" uid="uid://b0b4kwm7n0cva" path="res://Scripts/CardClasses/location_card.gd" id="3_e0ssn"]
+
+[resource]
+script = ExtResource("3_e0ssn")
+code = "01112"
+name = "Hallway"
+card_image = ExtResource("1_0yg1g")
+card_image_back = ExtResource("2_7y22l")

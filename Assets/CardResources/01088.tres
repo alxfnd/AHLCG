@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="EventCard" format=3 uid="uid://b5vnhit82rtpj"]
+
+[ext_resource type="Texture2D" uid="uid://cgtpoqfxc06ce" path="res://Assets/Images/01088.jpg" id="1_qmfxf"]
+[ext_resource type="Script" uid="uid://bg14ax1sq057t" path="res://Scripts/CardClasses/event_card.gd" id="2_lil73"]
+
+[resource]
+script = ExtResource("2_lil73")
+card_class = 5
+code = "01088"
+name = "Emergency Cache"
+card_image = ExtResource("1_qmfxf")

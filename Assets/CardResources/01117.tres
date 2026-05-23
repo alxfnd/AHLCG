@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="AssetCard" format=3 uid="uid://bhju2wfwdcx33"]
+
+[ext_resource type="Texture2D" uid="uid://ci80juooyafet" path="res://Assets/Images/01117.jpg" id="1_iqab0"]
+[ext_resource type="Script" uid="uid://cgogeklg7gs1d" path="res://Scripts/CardClasses/asset_card.gd" id="2_p4ci7"]
+
+[resource]
+script = ExtResource("2_p4ci7")
+card_class = 5
+code = "01117"
+name = "Lita Chantler"
+card_image = ExtResource("1_iqab0")

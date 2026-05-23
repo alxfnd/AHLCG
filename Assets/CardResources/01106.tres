@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="AgendaCard" format=3 uid="uid://df8qb4vflvqkq"]
+
+[ext_resource type="Texture2D" uid="uid://debrksfamk6vd" path="res://Assets/Images/01106.jpg" id="1_n1r8r"]
+[ext_resource type="Texture2D" uid="uid://ccvtsfu37yuhn" path="res://Assets/Images/01106b.jpg" id="2_vjjgr"]
+[ext_resource type="Script" uid="uid://bgw34hgau8xsa" path="res://Scripts/CardClasses/agenda_card.gd" id="3_oa63w"]
+
+[resource]
+script = ExtResource("3_oa63w")
+code = "01106"
+name = "Rise of the Ghouls"
+card_image = ExtResource("1_n1r8r")
+card_image_back = ExtResource("2_vjjgr")
+orientation_landscape = true

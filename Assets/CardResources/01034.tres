@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="AssetCard" format=3 uid="uid://cpalvghm8iiv"]
+
+[ext_resource type="Texture2D" uid="uid://dqpsg3l2sonfk" path="res://Assets/Images/01034.png" id="1_kwtv0"]
+[ext_resource type="Script" uid="uid://cgogeklg7gs1d" path="res://Scripts/CardClasses/asset_card.gd" id="2_5kup5"]
+
+[resource]
+script = ExtResource("2_5kup5")
+code = "01034"
+name = "Hyperawareness"
+card_image = ExtResource("1_kwtv0")

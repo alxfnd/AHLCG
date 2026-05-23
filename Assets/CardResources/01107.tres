@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="AgendaCard" format=3 uid="uid://cqbkh6vpjkidb"]
+
+[ext_resource type="Texture2D" uid="uid://cowldktxou0i4" path="res://Assets/Images/01107.jpg" id="1_ifpx7"]
+[ext_resource type="Texture2D" uid="uid://5ghvnlmvtiwp" path="res://Assets/Images/01107b.jpg" id="2_yncnb"]
+[ext_resource type="Script" uid="uid://bgw34hgau8xsa" path="res://Scripts/CardClasses/agenda_card.gd" id="3_klmq6"]
+
+[resource]
+script = ExtResource("3_klmq6")
+code = "01107"
+name = "They're Getting Out!"
+card_image = ExtResource("1_ifpx7")
+card_image_back = ExtResource("2_yncnb")
+orientation_landscape = true

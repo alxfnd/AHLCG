@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="LocationCard" format=3 uid="uid://cymrjlf4hldl6"]
+
+[ext_resource type="Texture2D" uid="uid://dvbi7111scln4" path="res://Assets/Images/01114.jpg" id="1_qmnep"]
+[ext_resource type="Texture2D" uid="uid://dissm0vxe5nbx" path="res://Assets/Images/01114b.png" id="2_iyhe7"]
+[ext_resource type="Script" uid="uid://b0b4kwm7n0cva" path="res://Scripts/CardClasses/location_card.gd" id="3_klftf"]
+
+[resource]
+script = ExtResource("3_klftf")
+code = "01114"
+name = "Cellar"
+card_image = ExtResource("1_qmnep")
+card_image_back = ExtResource("2_iyhe7")

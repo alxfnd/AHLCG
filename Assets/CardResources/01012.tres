@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="AssetCard" format=3 uid="uid://bu452k5dc5vae"]
+
+[ext_resource type="Texture2D" uid="uid://bhcvdi61e7igx" path="res://Assets/Images/01012.jpg" id="1_orm4s"]
+[ext_resource type="Script" uid="uid://cgogeklg7gs1d" path="res://Scripts/CardClasses/asset_card.gd" id="2_tefit"]
+
+[resource]
+script = ExtResource("2_tefit")
+card_class = 5
+code = "01012"
+name = "Heirloom of Hyperborea"
+card_image = ExtResource("1_orm4s")

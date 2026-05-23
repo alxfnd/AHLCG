@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="InvestigatorCard" format=3 uid="uid://bwlsabvu6wl8x"]
+
+[ext_resource type="Texture2D" uid="uid://bi3ar3qmyfxtd" path="res://Assets/Images/01003.png" id="1_34krr"]
+[ext_resource type="Texture2D" uid="uid://bcmo1raue060d" path="res://Assets/Images/01003b.jpg" id="2_gqdb0"]
+[ext_resource type="Script" uid="uid://7nh4ii6bu0sj" path="res://Scripts/CardClasses/investigator_card.gd" id="3_v07xs"]
+
+[resource]
+script = ExtResource("3_v07xs")
+card_class = 2
+code = "01003"
+name = "\"Skids\" O'Toole"
+card_image = ExtResource("1_34krr")
+card_image_back = ExtResource("2_gqdb0")
+orientation_landscape = true

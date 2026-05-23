@@ -11,4 +11,5 @@ type = 6
 name = "Roland Banks"
 card_image = ExtResource("1_uni5d")
 card_image_back = ExtResource("2_plyy0")
+orientation_landscape = true
 metadata/_custom_type_script = "uid://clxxbxqw7ryaa"

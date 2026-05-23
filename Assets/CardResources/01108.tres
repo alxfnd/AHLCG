@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ActCard" format=3 uid="uid://b0qwl13g6odto"]
+
+[ext_resource type="Texture2D" uid="uid://ccyu1v5auilyd" path="res://Assets/Images/01108.jpg" id="1_chk55"]
+[ext_resource type="Texture2D" uid="uid://cwbwqdt1vl8yo" path="res://Assets/Images/01108b.jpg" id="2_5v02l"]
+[ext_resource type="Script" uid="uid://benl3qcblx5c8" path="res://Scripts/CardClasses/act_card.gd" id="3_1wuqy"]
+
+[resource]
+script = ExtResource("3_1wuqy")
+code = "01108"
+name = "Trapped"
+card_image = ExtResource("1_chk55")
+card_image_back = ExtResource("2_5v02l")
+orientation_landscape = true

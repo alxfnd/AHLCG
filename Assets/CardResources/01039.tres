@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="SkillCard" format=3 uid="uid://echw0hjrgxli"]
+
+[ext_resource type="Texture2D" uid="uid://de326y6ohf7h0" path="res://Assets/Images/01039.jpg" id="1_b5bc7"]
+[ext_resource type="Script" uid="uid://bmqsp1em8tqmk" path="res://Scripts/CardClasses/skill_card.gd" id="2_owr8m"]
+
+[resource]
+script = ExtResource("2_owr8m")
+card_class = 1
+code = "01039"
+name = "Deduction"
+card_image = ExtResource("1_b5bc7")

@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="AssetCard" format=3 uid="uid://bhwwjabqsovtq"]
+
+[ext_resource type="Texture2D" uid="uid://bb4fld43jgh67" path="res://Assets/Images/01030.png" id="1_hxe1b"]
+[ext_resource type="Script" uid="uid://cgogeklg7gs1d" path="res://Scripts/CardClasses/asset_card.gd" id="2_y537r"]
+
+[resource]
+script = ExtResource("2_y537r")
+card_class = 1
+code = "01030"
+name = "Magnifying Glass"
+card_image = ExtResource("1_hxe1b")

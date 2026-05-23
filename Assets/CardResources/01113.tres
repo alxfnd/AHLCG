@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="LocationCard" format=3 uid="uid://layoy4x74l7b"]
+
+[ext_resource type="Texture2D" uid="uid://bqn6v6cq75q7p" path="res://Assets/Images/01113.jpg" id="1_uhcdf"]
+[ext_resource type="Texture2D" uid="uid://cpl5cic2d1qf1" path="res://Assets/Images/01113b.png" id="2_ssi32"]
+[ext_resource type="Script" uid="uid://b0b4kwm7n0cva" path="res://Scripts/CardClasses/location_card.gd" id="3_2pq8g"]
+
+[resource]
+script = ExtResource("3_2pq8g")
+code = "01113"
+name = "Attic"
+card_image = ExtResource("1_uhcdf")
+card_image_back = ExtResource("2_ssi32")

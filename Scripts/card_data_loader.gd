@@ -17,13 +17,27 @@ func _init() -> void:
 		data_received = json.data
 	
 	for card_data in data_received:
+		new_card = load("res://Assets/CardResources/%s.tres" % card_data["code"])
+		card_library.append(new_card)
+	
+	"""
 		var item : Dictionary = {}
 		item["code"] = card_data["code"]		
+		item["name"] = card_data["name"]
 		card_data_list.append(item)
 	
 	for item : Dictionary in card_data_list:
 		#card_resource = load("res://Assets/CardResources/%s.tres" % item["code"])
-		new_card = load("res://Assets/CardResources/%s.tres" % item["code"])
+		var file_path = "res://Assets/CardResources/%s.tres" % item["code"]
+		if not FileAccess.file_exists(file_path):
+			var new_resource = Card.new()
+			new_resource.code = item["code"]
+			new_resource.name = item["name"]
+			var save_result = ResourceSaver.save(new_resource, file_path)
+			if save_result != OK:
+				print(save_result)
+		#new_card = load("res://Assets/CardResources/%s.tres" % item["code"])
 		#TODO: Remove testing code
 		if item["code"] in ["01001","01020"]:
 			card_library.append(new_card)
+	"""

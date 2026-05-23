@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="ScenarioData" format=3 uid="uid://28j56i8dtv1d"]
+
+[ext_resource type="Script" uid="uid://clxxbxqw7ryaa" path="res://Scripts/CardClasses/card.gd" id="1_rhiug"]
+[ext_resource type="Script" uid="uid://bxskjiea7em4d" path="res://Scripts/ResourceClasses/scenario_data.gd" id="2_r27vp"]
+
+[resource]
+script = ExtResource("2_r27vp")
+scenario_name = "The Gathering"
+metadata/_custom_type_script = "uid://bxskjiea7em4d"

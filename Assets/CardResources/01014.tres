@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="AssetCard" format=3 uid="uid://dqqtvi6jkrx0f"]
+
+[ext_resource type="Texture2D" uid="uid://uhsqffvq6tiy" path="res://Assets/Images/01014.png" id="1_ncsa3"]
+[ext_resource type="Script" uid="uid://cgogeklg7gs1d" path="res://Scripts/CardClasses/asset_card.gd" id="2_4rnyu"]
+
+[resource]
+script = ExtResource("2_4rnyu")
+card_class = 5
+code = "01014"
+name = "Wendy's Amulet"
+card_image = ExtResource("1_ncsa3")

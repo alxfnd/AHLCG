@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="Card" format=3]
+
+[ext_resource type="Script" path="res://Scripts/CardClasses/card.gd" id="1_s7w7n"]
+
+[resource]
+script = ExtResource("1_s7w7n")
+code = "01052"
+name = "Sneak Attack"

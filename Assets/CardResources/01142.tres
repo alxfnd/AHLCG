@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="Card" format=3]
+
+[ext_resource type="Script" path="res://Scripts/CardClasses/card.gd" id="1_ayyp5"]
+
+[resource]
+script = ExtResource("1_ayyp5")
+code = "01142"
+name = "The Devourer Below"

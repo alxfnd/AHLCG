@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="EventCard" format=3 uid="uid://brybysi2ww4wy"]
+
+[ext_resource type="Texture2D" uid="uid://da1xgpjf5hpvv" path="res://Assets/Images/01043.jpg" id="1_bmrcd"]
+[ext_resource type="Script" uid="uid://bg14ax1sq057t" path="res://Scripts/CardClasses/event_card.gd" id="2_kx4o1"]
+
+[resource]
+script = ExtResource("2_kx4o1")
+card_class = 1
+code = "01043"
+name = "Cryptic Research"
+card_image = ExtResource("1_bmrcd")

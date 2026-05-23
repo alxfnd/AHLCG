@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="TreacheryCard" format=3 uid="uid://bj1y4bjyvwsmp"]
+
+[ext_resource type="Texture2D" uid="uid://dtxu43iqm44di" path="res://Assets/Images/01162.png" id="1_cwqkk"]
+[ext_resource type="Script" uid="uid://cg62k5cc1ouai" path="res://Scripts/CardClasses/treachery_card.gd" id="2_iwcwn"]
+
+[resource]
+script = ExtResource("2_iwcwn")
+code = "01162"
+name = "Grasping Hands"
+card_image = ExtResource("1_cwqkk")

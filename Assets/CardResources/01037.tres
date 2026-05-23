@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="EventCard" format=3 uid="uid://drxnelrulxop3"]
+
+[ext_resource type="Texture2D" uid="uid://vtt1fmy1xb2u" path="res://Assets/Images/01037.jpg" id="1_vfmph"]
+[ext_resource type="Script" uid="uid://bg14ax1sq057t" path="res://Scripts/CardClasses/event_card.gd" id="2_ovesj"]
+
+[resource]
+script = ExtResource("2_ovesj")
+card_class = 1
+code = "01037"
+name = "Working a Hunch"
+card_image = ExtResource("1_vfmph")

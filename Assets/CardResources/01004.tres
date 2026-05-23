@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="InvestigatorCard" format=3 uid="uid://cw1tox71jjae5"]
+
+[ext_resource type="Texture2D" uid="uid://csb1egsg4ipsl" path="res://Assets/Images/01004.png" id="1_i8dug"]
+[ext_resource type="Texture2D" uid="uid://bod7i56ni2nfv" path="res://Assets/Images/01004b.jpg" id="2_5mdt5"]
+[ext_resource type="Script" uid="uid://7nh4ii6bu0sj" path="res://Scripts/CardClasses/investigator_card.gd" id="3_f05y3"]
+
+[resource]
+script = ExtResource("3_f05y3")
+card_class = 3
+code = "01004"
+name = "Agnes Baker"
+card_image = ExtResource("1_i8dug")
+card_image_back = ExtResource("2_5mdt5")
+orientation_landscape = true

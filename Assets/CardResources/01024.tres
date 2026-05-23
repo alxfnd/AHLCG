@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="EventCard" format=3 uid="uid://b6bnj43chea20"]
+
+[ext_resource type="Texture2D" uid="uid://dtnodvr7r3fml" path="res://Assets/Images/01024.jpg" id="1_l5gwa"]
+[ext_resource type="Script" uid="uid://bg14ax1sq057t" path="res://Scripts/CardClasses/event_card.gd" id="2_ath0i"]
+
+[resource]
+script = ExtResource("2_ath0i")
+code = "01024"
+name = "Dynamite Blast"
+card_image = ExtResource("1_l5gwa")

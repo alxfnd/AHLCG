@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="InvestigatorCard" format=3 uid="uid://b2tek51ol7tcp"]
+
+[ext_resource type="Texture2D" uid="uid://df6bldagtq0cy" path="res://Assets/Images/01005.png" id="1_1mwvt"]
+[ext_resource type="Texture2D" uid="uid://bh6030f1vcaor" path="res://Assets/Images/01005b.png" id="2_pxjcx"]
+[ext_resource type="Script" uid="uid://7nh4ii6bu0sj" path="res://Scripts/CardClasses/investigator_card.gd" id="3_5v1rh"]
+
+[resource]
+script = ExtResource("3_5v1rh")
+card_class = 4
+code = "01005"
+name = "Wendy Adams"
+card_image = ExtResource("1_1mwvt")
+card_image_back = ExtResource("2_pxjcx")
+orientation_landscape = true

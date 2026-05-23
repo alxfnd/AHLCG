@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="AgendaCard" format=3 uid="uid://bmyyewufikgh1"]
+
+[ext_resource type="Texture2D" uid="uid://bo8mq3rqa74ti" path="res://Assets/Images/01105.jpg" id="1_1wd5u"]
+[ext_resource type="Texture2D" uid="uid://sbi0rooq0hq0" path="res://Assets/Images/01105b.jpg" id="2_na5ee"]
+[ext_resource type="Script" uid="uid://bgw34hgau8xsa" path="res://Scripts/CardClasses/agenda_card.gd" id="3_eauc4"]
+
+[resource]
+script = ExtResource("3_eauc4")
+code = "01105"
+name = "What's Going On?!"
+card_image = ExtResource("1_1wd5u")
+card_image_back = ExtResource("2_na5ee")
+orientation_landscape = true

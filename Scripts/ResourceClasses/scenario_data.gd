@@ -1,10 +1,12 @@
 extends Resource
 class_name ScenarioData
 
-var scenario_name
-var scenario_chaos_bag : Dictionary
-var scenario_card
-var scenario_agenda
-var scenario_act
-var scenario_locations
-var set_aside
+@export var scenario_name : String
+@export var scenario_chaos_bag : Dictionary
+@export var scenario_card : Array[Card]
+@export var scenario_agenda : Array[Card]
+@export var scenario_act : Array[Card]
+@export var scenario_locations : Array[Card]
+@export var set_aside : Array[Card]
+var story_text : Array[String]
+var story_triggers

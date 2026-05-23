@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="TreacheryCard" format=3 uid="uid://c4lyges5k3rym"]
+
+[ext_resource type="Texture2D" uid="uid://gifhcr4lsmhp" path="res://Assets/Images/01168.jpg" id="1_ngqsd"]
+[ext_resource type="Script" uid="uid://cg62k5cc1ouai" path="res://Scripts/CardClasses/treachery_card.gd" id="2_173ym"]
+
+[resource]
+script = ExtResource("2_173ym")
+code = "01168"
+name = "Obscuring Fog"
+card_image = ExtResource("1_ngqsd")

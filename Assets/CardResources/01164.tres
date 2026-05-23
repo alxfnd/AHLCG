@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="TreacheryCard" format=3 uid="uid://dhkg8ibelurun"]
+
+[ext_resource type="Texture2D" uid="uid://c6e6fp633c0xl" path="res://Assets/Images/01164.png" id="1_hlav6"]
+[ext_resource type="Script" uid="uid://cg62k5cc1ouai" path="res://Scripts/CardClasses/treachery_card.gd" id="2_7p2nn"]
+
+[resource]
+script = ExtResource("2_7p2nn")
+code = "01164"
+name = "Frozen in Fear"
+card_image = ExtResource("1_hlav6")

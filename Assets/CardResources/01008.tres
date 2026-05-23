@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="AssetCard" format=3 uid="uid://bdlmaom7qnm12"]
+
+[ext_resource type="Texture2D" uid="uid://dkrwxi2hinj1l" path="res://Assets/Images/01008.jpg" id="1_1og2p"]
+[ext_resource type="Script" uid="uid://cgogeklg7gs1d" path="res://Scripts/CardClasses/asset_card.gd" id="2_dp401"]
+
+[resource]
+script = ExtResource("2_dp401")
+card_class = 5
+code = "01008"
+name = "Daisy's Tote Bag"
+card_image = ExtResource("1_1og2p")

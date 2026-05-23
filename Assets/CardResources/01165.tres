@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="TreacheryCard" format=3 uid="uid://c2eblxxwanpx0"]
+
+[ext_resource type="Texture2D" uid="uid://dlg5eg5o2nujs" path="res://Assets/Images/01165.png" id="1_85v10"]
+[ext_resource type="Script" uid="uid://cg62k5cc1ouai" path="res://Scripts/CardClasses/treachery_card.gd" id="2_y4153"]
+
+[resource]
+script = ExtResource("2_y4153")
+code = "01165"
+name = "Dissonant Voices"
+card_image = ExtResource("1_85v10")

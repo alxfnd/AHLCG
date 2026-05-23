@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="EventCard" format=3 uid="uid://dg31ta582aahu"]
+
+[ext_resource type="Texture2D" uid="uid://dqb4wwxyqx6k5" path="res://Assets/Images/01026.png" id="1_p76hd"]
+[ext_resource type="Script" uid="uid://bg14ax1sq057t" path="res://Scripts/CardClasses/event_card.gd" id="2_gb5uv"]
+
+[resource]
+script = ExtResource("2_gb5uv")
+code = "01026"
+name = "Extra Ammunition"
+card_image = ExtResource("1_p76hd")

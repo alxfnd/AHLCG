@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="EnemyCard" format=3 uid="uid://blole2bp84ujn"]
+
+[ext_resource type="Texture2D" uid="uid://bmqayxbx83god" path="res://Assets/Images/01170.jpg" id="1_r1ufd"]
+[ext_resource type="Script" uid="uid://icwcwh07myri" path="res://Scripts/CardClasses/enemy_card.gd" id="2_ds0x2"]
+
+[resource]
+script = ExtResource("2_ds0x2")
+code = "01170"
+name = "Wizard of the Order"
+card_image = ExtResource("1_r1ufd")

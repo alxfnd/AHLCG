@@ -1,0 +1,2 @@
+extends EncounterCard
+class_name TreacheryCard

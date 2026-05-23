@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ActCard" format=3 uid="uid://d7rk8aru2guu"]
+
+[ext_resource type="Texture2D" uid="uid://ur8x55vboms8" path="res://Assets/Images/01109.jpg" id="1_tbiyq"]
+[ext_resource type="Texture2D" uid="uid://c0a0q0b6u3xi6" path="res://Assets/Images/01109b.jpg" id="2_8uent"]
+[ext_resource type="Script" uid="uid://benl3qcblx5c8" path="res://Scripts/CardClasses/act_card.gd" id="3_haji8"]
+
+[resource]
+script = ExtResource("3_haji8")
+code = "01109"
+name = "The Barrier"
+card_image = ExtResource("1_tbiyq")
+card_image_back = ExtResource("2_8uent")
+orientation_landscape = true

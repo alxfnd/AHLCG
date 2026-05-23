@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="AssetCard" format=3 uid="uid://b83ljmd3733df"]
+
+[ext_resource type="Texture2D" uid="uid://t8pwkryucelh" path="res://Assets/Images/01017.png" id="1_pp2p8"]
+[ext_resource type="Script" uid="uid://cgogeklg7gs1d" path="res://Scripts/CardClasses/asset_card.gd" id="2_xsw7m"]
+
+[resource]
+script = ExtResource("2_xsw7m")
+code = "01017"
+name = "Physical Training"
+card_image = ExtResource("1_pp2p8")

@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="AssetCard" format=3 uid="uid://cpl6r3iy4kx1a"]
+
+[ext_resource type="Texture2D" uid="uid://b7yomr70wdeht" path="res://Assets/Images/01016.png" id="1_o57f4"]
+[ext_resource type="Script" uid="uid://cgogeklg7gs1d" path="res://Scripts/CardClasses/asset_card.gd" id="2_kkr74"]
+
+[resource]
+script = ExtResource("2_kkr74")
+code = "01016"
+type = 2
+name = ".45 Automatic"
+card_image = ExtResource("1_o57f4")

@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="TreacheryCard" format=3 uid="uid://c0qawjyiooxd2"]
+
+[ext_resource type="Texture2D" uid="uid://c0nlrt5v846l8" path="res://Assets/Images/01163.png" id="1_ps7ux"]
+[ext_resource type="Script" uid="uid://cg62k5cc1ouai" path="res://Scripts/CardClasses/treachery_card.gd" id="2_qblkq"]
+
+[resource]
+script = ExtResource("2_qblkq")
+code = "01163"
+name = "Rotting Remains"
+card_image = ExtResource("1_ps7ux")

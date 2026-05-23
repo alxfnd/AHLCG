@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="EnemyCard" format=3 uid="uid://xgojgn4a6ngt"]
+
+[ext_resource type="Texture2D" uid="uid://cr48spj26xsej" path="res://Assets/Images/01159.png" id="1_agg2y"]
+[ext_resource type="Script" uid="uid://icwcwh07myri" path="res://Scripts/CardClasses/enemy_card.gd" id="2_rdvvo"]
+
+[resource]
+script = ExtResource("2_rdvvo")
+code = "01159"
+name = "Swarm of Rats"
+card_image = ExtResource("1_agg2y")

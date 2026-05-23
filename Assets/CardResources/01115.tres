@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="LocationCard" format=3 uid="uid://be3as68ldi3cc"]
+
+[ext_resource type="Texture2D" uid="uid://ddoj866mn2pud" path="res://Assets/Images/01115.jpg" id="1_tsy6u"]
+[ext_resource type="Texture2D" uid="uid://dh0h3c48yd24x" path="res://Assets/Images/01115b.png" id="2_7dq78"]
+[ext_resource type="Script" uid="uid://b0b4kwm7n0cva" path="res://Scripts/CardClasses/location_card.gd" id="3_7cgbr"]
+
+[resource]
+script = ExtResource("3_7cgbr")
+code = "01115"
+name = "Parlor"
+card_image = ExtResource("1_tsy6u")
+card_image_back = ExtResource("2_7dq78")

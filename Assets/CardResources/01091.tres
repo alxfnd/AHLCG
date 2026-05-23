@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="SkillCard" format=3 uid="uid://cos2ufqilxhxn"]
+
+[ext_resource type="Texture2D" uid="uid://leoii7sv1l06" path="res://Assets/Images/01091.jpg" id="1_faiqd"]
+[ext_resource type="Script" uid="uid://bmqsp1em8tqmk" path="res://Scripts/CardClasses/skill_card.gd" id="2_fj15s"]
+
+[resource]
+script = ExtResource("2_fj15s")
+card_class = 5
+code = "01091"
+name = "Overpower"
+card_image = ExtResource("1_faiqd")

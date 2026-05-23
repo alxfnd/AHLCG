@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="TreacheryCard" format=3 uid="uid://mrpcj322fg57"]
+
+[ext_resource type="Texture2D" uid="uid://codrlt8ytypun" path="res://Assets/Images/01013.jpg" id="1_7ethu"]
+[ext_resource type="Script" uid="uid://cg62k5cc1ouai" path="res://Scripts/CardClasses/treachery_card.gd" id="2_1781c"]
+
+[resource]
+script = ExtResource("2_1781c")
+code = "01013"
+name = "Dark Memory"
+card_image = ExtResource("1_7ethu")

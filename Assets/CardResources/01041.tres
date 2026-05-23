@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="AssetCard" format=3 uid="uid://dt1b50lhsexlf"]
+
+[ext_resource type="Texture2D" uid="uid://cvocmvw7eky2t" path="res://Assets/Images/01041.jpg" id="1_5kuit"]
+[ext_resource type="Script" uid="uid://cgogeklg7gs1d" path="res://Scripts/CardClasses/asset_card.gd" id="2_idqvu"]
+
+[resource]
+script = ExtResource("2_idqvu")
+card_class = 1
+code = "01041"
+name = "Disc of Itzamna"
+card_image = ExtResource("1_5kuit")

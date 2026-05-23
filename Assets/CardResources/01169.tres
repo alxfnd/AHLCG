@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="EnemyCard" format=3 uid="uid://hmt2bd3mbo8a"]
+
+[ext_resource type="Texture2D" uid="uid://c41ohvfvf04qv" path="res://Assets/Images/01169.jpg" id="1_bujwp"]
+[ext_resource type="Script" uid="uid://icwcwh07myri" path="res://Scripts/CardClasses/enemy_card.gd" id="2_4dt1j"]
+
+[resource]
+script = ExtResource("2_4dt1j")
+code = "01169"
+name = "Acolyte"
+card_image = ExtResource("1_bujwp")

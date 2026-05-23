@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="AssetCard" format=3 uid="uid://cxglc7tonyy2e"]
+
+[ext_resource type="Texture2D" uid="uid://bufnljqg6lm3w" path="res://Assets/Images/01033.png" id="1_utqhg"]
+[ext_resource type="Script" uid="uid://cgogeklg7gs1d" path="res://Scripts/CardClasses/asset_card.gd" id="2_xlpq1"]
+
+[resource]
+script = ExtResource("2_xlpq1")
+code = "01033"
+name = "Dr. Milan Christopher"
+card_image = ExtResource("1_utqhg")

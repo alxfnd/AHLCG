@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="AssetCard" format=3 uid="uid://daveuvhyrrra7"]
+
+[ext_resource type="Texture2D" uid="uid://bfj6be22jwjbt" path="res://Assets/Images/01027.png" id="1_2e04b"]
+[ext_resource type="Script" uid="uid://cgogeklg7gs1d" path="res://Scripts/CardClasses/asset_card.gd" id="2_50f7m"]
+
+[resource]
+script = ExtResource("2_50f7m")
+code = "01027"
+name = "Police Badge"
+card_image = ExtResource("1_2e04b")

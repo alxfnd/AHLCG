@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="TreacheryCard" format=3 uid="uid://dqfol2fa5whtx"]
+
+[ext_resource type="Texture2D" uid="uid://btmdt2noe3unk" path="res://Assets/Images/01174.jpg" id="1_pjwml"]
+[ext_resource type="Script" uid="uid://cg62k5cc1ouai" path="res://Scripts/CardClasses/treachery_card.gd" id="2_0052l"]
+
+[resource]
+script = ExtResource("2_0052l")
+code = "01174"
+name = "Locked Door"
+card_image = ExtResource("1_pjwml")

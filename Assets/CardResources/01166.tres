@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="TreacheryCard" format=3 uid="uid://djytoo6peib28"]
+
+[ext_resource type="Texture2D" uid="uid://csajy6m3aok2v" path="res://Assets/Images/01166.jpg" id="1_5nv4f"]
+[ext_resource type="Script" uid="uid://cg62k5cc1ouai" path="res://Scripts/CardClasses/treachery_card.gd" id="2_r71sw"]
+
+[resource]
+script = ExtResource("2_r71sw")
+code = "01166"
+name = "Ancient Evils"
+card_image = ExtResource("1_5nv4f")

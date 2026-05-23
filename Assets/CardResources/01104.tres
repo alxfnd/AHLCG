@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ScenarioCard" format=3 uid="uid://cd7op1xxicxu"]
+
+[ext_resource type="Texture2D" uid="uid://ckned5spknv8y" path="res://Assets/Images/01104.jpg" id="1_xgrid"]
+[ext_resource type="Texture2D" uid="uid://in4felc03ei2" path="res://Assets/Images/01104b.jpg" id="2_f8ltl"]
+[ext_resource type="Script" uid="uid://cwbwemk3yekli" path="res://Scripts/CardClasses/scenario_card.gd" id="3_f41le"]
+
+[resource]
+script = ExtResource("3_f41le")
+code = "01104"
+type = 9
+name = "The Gathering"
+card_image = ExtResource("1_xgrid")
+card_image_back = ExtResource("2_f8ltl")

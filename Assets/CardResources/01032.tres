@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="AssetCard" format=3 uid="uid://emqq33xrcv5o"]
+
+[ext_resource type="Texture2D" uid="uid://bc75ylnkiy728" path="res://Assets/Images/01032.png" id="1_0767k"]
+[ext_resource type="Script" uid="uid://cgogeklg7gs1d" path="res://Scripts/CardClasses/asset_card.gd" id="2_gnekw"]
+
+[resource]
+script = ExtResource("2_gnekw")
+card_class = 1
+code = "01032"
+name = "Research Librarian"
+card_image = ExtResource("1_0767k")

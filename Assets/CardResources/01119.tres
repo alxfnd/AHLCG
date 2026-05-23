@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="EnemyCard" format=3 uid="uid://dcdi5rqngn4x0"]
+
+[ext_resource type="Texture2D" uid="uid://bhxpl420a0c64" path="res://Assets/Images/01119.png" id="1_kqdld"]
+[ext_resource type="Script" uid="uid://icwcwh07myri" path="res://Scripts/CardClasses/enemy_card.gd" id="2_mstxo"]
+
+[resource]
+script = ExtResource("2_mstxo")
+code = "01119"
+name = "Icy Ghoul"
+card_image = ExtResource("1_kqdld")

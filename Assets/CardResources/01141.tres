@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="Card" format=3]
+
+[ext_resource type="Script" path="res://Scripts/CardClasses/card.gd" id="1_vbm6o"]
+
+[resource]
+script = ExtResource("1_vbm6o")
+code = "01141"
+name = "Ruth Turner"

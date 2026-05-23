@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="InvestigatorCard" format=3 uid="uid://dkws5yw2j64b"]
+
+[ext_resource type="Texture2D" uid="uid://cxb0maxeuip4b" path="res://Assets/Images/01002.png" id="1_3q5ux"]
+[ext_resource type="Texture2D" uid="uid://bulrucux1gjnw" path="res://Assets/Images/01002b.jpg" id="2_2jwyi"]
+[ext_resource type="Script" uid="uid://7nh4ii6bu0sj" path="res://Scripts/CardClasses/investigator_card.gd" id="3_lfn1m"]
+
+[resource]
+script = ExtResource("3_lfn1m")
+card_class = 1
+code = "01002"
+name = "Daisy Walker"
+card_image = ExtResource("1_3q5ux")
+card_image_back = ExtResource("2_2jwyi")
+orientation_landscape = true

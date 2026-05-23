@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="TreacheryCard" format=3 uid="uid://u0snq3enuio6"]
+
+[ext_resource type="Texture2D" uid="uid://fvelvidytuf7" path="res://Assets/Images/01011.png" id="1_2q7d5"]
+[ext_resource type="Script" uid="uid://cg62k5cc1ouai" path="res://Scripts/CardClasses/treachery_card.gd" id="2_ka0ge"]
+
+[resource]
+script = ExtResource("2_ka0ge")
+code = "01011"
+name = "Hospital Debts"
+card_image = ExtResource("1_2q7d5")

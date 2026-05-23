@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="SkillCard" format=3 uid="uid://dtotje6qgocir"]
+
+[ext_resource type="Texture2D" uid="uid://bst5j4mi0o1x8" path="res://Assets/Images/01025.jpg" id="1_nnsg2"]
+[ext_resource type="Script" uid="uid://bmqsp1em8tqmk" path="res://Scripts/CardClasses/skill_card.gd" id="2_aivbe"]
+
+[resource]
+script = ExtResource("2_aivbe")
+code = "01025"
+name = "Vicious Blow"
+card_image = ExtResource("1_nnsg2")

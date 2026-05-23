@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="AssetCard" format=3 uid="uid://busyvm10wqvvx"]
+
+[ext_resource type="Texture2D" uid="uid://cq4k5c6sv5v8t" path="res://Assets/Images/01028.jpg" id="1_d3h8g"]
+[ext_resource type="Script" uid="uid://cgogeklg7gs1d" path="res://Scripts/CardClasses/asset_card.gd" id="2_7a1v1"]
+
+[resource]
+script = ExtResource("2_7a1v1")
+code = "01028"
+name = "Beat Cop"
+card_image = ExtResource("1_d3h8g")

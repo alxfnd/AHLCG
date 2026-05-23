@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="TreacheryCard" format=3 uid="uid://dgs0v7ybckpan"]
+
+[ext_resource type="Texture2D" uid="uid://crx20o1rsm7se" path="res://Assets/Images/01015.png" id="1_1xkxa"]
+[ext_resource type="Script" uid="uid://cg62k5cc1ouai" path="res://Scripts/CardClasses/treachery_card.gd" id="2_vhgyh"]
+
+[resource]
+script = ExtResource("2_vhgyh")
+code = "01015"
+name = "Abandoned and Alone"
+card_image = ExtResource("1_1xkxa")

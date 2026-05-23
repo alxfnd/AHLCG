@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="EventCard" format=3 uid="uid://cqw01ga03ly8y"]
+
+[ext_resource type="Texture2D" uid="uid://bcfm0h5u671uv" path="res://Assets/Images/01038.png" id="1_jpif1"]
+[ext_resource type="Script" uid="uid://bg14ax1sq057t" path="res://Scripts/CardClasses/event_card.gd" id="2_ohg8w"]
+
+[resource]
+script = ExtResource("2_ohg8w")
+card_class = 1
+code = "01038"
+name = "Barricade"
+card_image = ExtResource("1_jpif1")

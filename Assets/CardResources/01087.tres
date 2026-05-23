@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="AssetCard" format=3 uid="uid://d3w5sfjg7qogr"]
+
+[ext_resource type="Texture2D" uid="uid://drfr7q4co06rh" path="res://Assets/Images/01087.png" id="1_j4tsi"]
+[ext_resource type="Script" uid="uid://cgogeklg7gs1d" path="res://Scripts/CardClasses/asset_card.gd" id="2_h8gxi"]
+
+[resource]
+script = ExtResource("2_h8gxi")
+card_class = 5
+code = "01087"
+name = "Flashlight"
+card_image = ExtResource("1_j4tsi")

@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="EnemyCard" format=3 uid="uid://m24ifrx6n2mk"]
+
+[ext_resource type="Texture2D" uid="uid://cbn2a1jew2the" path="res://Assets/Images/01118.jpg" id="1_u6rhc"]
+[ext_resource type="Script" uid="uid://icwcwh07myri" path="res://Scripts/CardClasses/enemy_card.gd" id="2_jsm1x"]
+
+[resource]
+script = ExtResource("2_jsm1x")
+code = "01118"
+name = "Flesh-Eater"
+card_image = ExtResource("1_u6rhc")

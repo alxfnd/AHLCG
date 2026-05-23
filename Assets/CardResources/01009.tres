@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="TreacheryCard" format=3 uid="uid://mrehx07qwe3s"]
+
+[ext_resource type="Texture2D" uid="uid://cp61hr3w7gr1v" path="res://Assets/Images/01009.png" id="1_y454c"]
+[ext_resource type="Script" uid="uid://cg62k5cc1ouai" path="res://Scripts/CardClasses/treachery_card.gd" id="2_hilgv"]
+
+[resource]
+script = ExtResource("2_hilgv")
+code = "01009"
+name = "The Necronomicon"
+card_image = ExtResource("1_y454c")

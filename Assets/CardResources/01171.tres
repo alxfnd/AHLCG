@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="TreacheryCard" format=3 uid="uid://bhfqnodd5om8s"]
+
+[ext_resource type="Texture2D" uid="uid://dynjuxpemt4o" path="res://Assets/Images/01171.png" id="1_h70xe"]
+[ext_resource type="Script" uid="uid://cg62k5cc1ouai" path="res://Scripts/CardClasses/treachery_card.gd" id="2_d04si"]
+
+[resource]
+script = ExtResource("2_d04si")
+code = "01171"
+name = "Mysterious Chanting"
+card_image = ExtResource("1_h70xe")

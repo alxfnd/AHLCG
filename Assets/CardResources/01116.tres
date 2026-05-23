@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="EnemyCard" format=3 uid="uid://p2sqjqth3qbi"]
+
+[ext_resource type="Texture2D" uid="uid://b3ebmeyj5b3xr" path="res://Assets/Images/01116.png" id="1_ecboh"]
+[ext_resource type="Script" uid="uid://icwcwh07myri" path="res://Scripts/CardClasses/enemy_card.gd" id="2_co4vo"]
+
+[resource]
+script = ExtResource("2_co4vo")
+code = "01116"
+name = "Ghoul Priest"
+card_image = ExtResource("1_ecboh")

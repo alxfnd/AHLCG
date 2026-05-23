@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ActCard" format=3 uid="uid://dwrfd5x3jqu2h"]
+
+[ext_resource type="Texture2D" uid="uid://rehsbbh3pg85" path="res://Assets/Images/01110.jpg" id="1_bjlhe"]
+[ext_resource type="Texture2D" uid="uid://c0jko7xejdw6i" path="res://Assets/Images/01110b.jpg" id="2_2025k"]
+[ext_resource type="Script" uid="uid://benl3qcblx5c8" path="res://Scripts/CardClasses/act_card.gd" id="3_yjxb8"]
+
+[resource]
+script = ExtResource("3_yjxb8")
+code = "01110"
+name = "What Have You Done?"
+card_image = ExtResource("1_bjlhe")
+card_image_back = ExtResource("2_2025k")
+orientation_landscape = true
