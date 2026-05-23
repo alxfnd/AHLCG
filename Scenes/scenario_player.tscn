@@ -21,3 +21,17 @@ size_flags_vertical = 0
 [node name="Investigator" type="CanvasLayer" parent="." unique_id=1830765011]
 
 [node name="PlayArea" type="CanvasLayer" parent="." unique_id=1599935333]
+
+[node name="PlayerHand" type="HBoxContainer" parent="PlayArea" unique_id=1004190210]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -20.0
+offset_top = -40.0
+offset_right = 20.0
+grow_horizontal = 2
+grow_vertical = 0
+size_flags_horizontal = 4
+size_flags_vertical = 8

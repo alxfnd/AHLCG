@@ -24,5 +24,6 @@ func _init() -> void:
 	for item : Dictionary in card_data_list:
 		#card_resource = load("res://Assets/CardResources/%s.tres" % item["code"])
 		new_card = load("res://Assets/CardResources/%s.tres" % item["code"])
-		card_library.append(new_card)
-		return
+		#TODO: Remove testing code
+		if item["code"] in ["01001","01020"]:
+			card_library.append(new_card)

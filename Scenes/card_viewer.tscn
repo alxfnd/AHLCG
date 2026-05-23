@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://cukwhibxidj76"]
 
-[ext_resource type="Script" uid="uid://cavsbi0i3hlne" path="res://Scripts/card_viewer.gd" id="1_8qr67"]
-[ext_resource type="Script" uid="uid://drvk0op7b44uk" path="res://Scripts/card_data.gd" id="2_8qr67"]
+[ext_resource type="Script" uid="uid://cavsbi0i3hlne" path="res://Scripts/[old] card_viewer.gd" id="1_8qr67"]
+[ext_resource type="Script" uid="uid://drvk0op7b44uk" path="res://Scripts/[old] card_data.gd" id="2_8qr67"]
 
 [node name="CardViewer" type="Node2D" unique_id=1710185975]
 script = ExtResource("1_8qr67")
