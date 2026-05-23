@@ -1,0 +1,2 @@
+extends PlayerCard
+class_name AssetCard
