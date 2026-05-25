@@ -1,8 +1,10 @@
 [gd_resource type="Resource" script_class="CampaignData" format=3 uid="uid://d28t3hpdd2li2"]
 
+[ext_resource type="Script" uid="uid://bxskjiea7em4d" path="res://Scripts/ResourceClasses/scenario_data.gd" id="1_2hkst"]
 [ext_resource type="Script" uid="uid://cxvhdp312htbi" path="res://Scripts/ResourceClasses/campaign_data.gd" id="1_15g3h"]
 [ext_resource type="Script" uid="uid://cykvvtl5uxd0s" path="res://Scripts/ResourceClasses/encounter_set.gd" id="1_oxhxo"]
 [ext_resource type="Resource" uid="uid://crrysry23wjc1" path="res://Assets/Campaigns/NotZ/Encounter Sets/Locked Doors.tres" id="2_sf551"]
+[ext_resource type="Resource" uid="uid://28j56i8dtv1d" path="res://Assets/Campaigns/NotZ/the_gathering.tres" id="2_udqfm"]
 [ext_resource type="Resource" uid="uid://dqsd7uv7vfxaa" path="res://Assets/Campaigns/NotZ/Encounter Sets/Ancient Evils.tres" id="3_bkifs"]
 [ext_resource type="Resource" uid="uid://bxuuvslodjnuv" path="res://Assets/Campaigns/NotZ/Encounter Sets/Rats.tres" id="4_dj0g6"]
 [ext_resource type="Resource" uid="uid://b6l458ykjebdr" path="res://Assets/Campaigns/NotZ/Encounter Sets/Striking Fear.tres" id="5_f468o"]
@@ -13,5 +15,6 @@
 
 [resource]
 script = ExtResource("1_15g3h")
+all_scenarios = Array[ExtResource("1_2hkst")]([ExtResource("2_udqfm")])
 campaign_encounter_sets = Array[ExtResource("1_oxhxo")]([ExtResource("2_sf551"), ExtResource("3_bkifs"), ExtResource("4_dj0g6"), ExtResource("5_f468o"), ExtResource("6_kca3a"), ExtResource("7_78kt6"), ExtResource("8_8khmp"), ExtResource("9_t725a")])
 metadata/_custom_type_script = "uid://cxvhdp312htbi"

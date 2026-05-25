@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="CampaignTracker" format=3 uid="uid://cr1wgvkkr4ib3"]
+
+[ext_resource type="Resource" uid="uid://d28t3hpdd2li2" path="res://Assets/Campaigns/notz_campaign.tres" id="1_doi33"]
+[ext_resource type="Script" uid="uid://dw3gmxr8mhk74" path="res://Scripts/ResourceClasses/player_investigator.gd" id="1_m6qtm"]
+[ext_resource type="Resource" uid="uid://d3fg3ulvk8u5s" path="res://Assets/Investigators/StarterDecks/roland_banks.tres" id="2_doi33"]
+[ext_resource type="Script" uid="uid://b1cj0d2oowml2" path="res://Scripts/ResourceClasses/campaign_tracker.gd" id="4_duq1l"]
+[ext_resource type="Script" uid="uid://bxskjiea7em4d" path="res://Scripts/ResourceClasses/scenario_data.gd" id="4_mlxp0"]
+[ext_resource type="Resource" uid="uid://28j56i8dtv1d" path="res://Assets/Campaigns/NotZ/the_gathering.tres" id="6_mlxp0"]
+
+[resource]
+script = ExtResource("4_duq1l")
+campaign = ExtResource("1_doi33")
+investigator_count = 1
+investigator_players = Array[ExtResource("1_m6qtm")]([ExtResource("2_doi33")])
+unplayed_scenarios = Array[ExtResource("4_mlxp0")]([ExtResource("6_mlxp0")])
+metadata/_custom_type_script = "uid://cxvhdp312htbi"

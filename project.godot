@@ -17,6 +17,7 @@ config/icon="res://icon.svg"
 [autoload]
 
 CardLibrary="*uid://6l4ojkavbfox"
+CampaignManager="*uid://cesxtfh53kktg"
 
 [display]
 

@@ -1,8 +1,8 @@
-[gd_resource type="Resource" script_class="StarterDeck" format=3 uid="uid://d3fg3ulvk8u5s"]
+[gd_resource type="Resource" script_class="PlayerInvestigator" format=3 uid="uid://d3fg3ulvk8u5s"]
 
 [ext_resource type="Script" uid="uid://clxxbxqw7ryaa" path="res://Scripts/CardClasses/card.gd" id="1_b5s0k"]
 [ext_resource type="Resource" uid="uid://bqdo8agas2ajq" path="res://Assets/CardResources/01006.tres" id="2_6ol8m"]
-[ext_resource type="Script" uid="uid://dw3gmxr8mhk74" path="res://Scripts/ResourceClasses/starter_deck.gd" id="2_v42sd"]
+[ext_resource type="Script" uid="uid://dw3gmxr8mhk74" path="res://Scripts/ResourceClasses/player_investigator.gd" id="2_v42sd"]
 [ext_resource type="Resource" uid="uid://jltkwqkun03e" path="res://Assets/CardResources/01007.tres" id="3_qv3hb"]
 [ext_resource type="Resource" uid="uid://cpl6r3iy4kx1a" path="res://Assets/CardResources/01016.tres" id="4_d65kl"]
 [ext_resource type="Resource" uid="uid://b83ljmd3733df" path="res://Assets/CardResources/01017.tres" id="5_2qd06"]
@@ -32,6 +32,6 @@
 
 [resource]
 script = ExtResource("2_v42sd")
-investigator_name = "Roland Banks"
+investigator_name = "Roland Banks By The Book"
 investigator_deck = Array[ExtResource("1_b5s0k")]([ExtResource("2_6ol8m"), ExtResource("3_qv3hb"), ExtResource("4_d65kl"), ExtResource("5_2qd06"), ExtResource("6_b7wf8"), ExtResource("7_0v6c2"), ExtResource("8_g2fi0"), ExtResource("9_ypl8a"), ExtResource("10_5d2mc"), ExtResource("11_sxnwi"), ExtResource("12_esvks"), ExtResource("13_rr5fs"), ExtResource("14_g8gof"), ExtResource("15_h8q4i"), ExtResource("16_1wiu3"), ExtResource("17_770dl"), ExtResource("18_rlwn6"), ExtResource("19_widt8"), ExtResource("20_mxhrn"), ExtResource("21_33s2a"), ExtResource("22_hg74i"), ExtResource("23_oysll"), ExtResource("24_vugw6"), ExtResource("25_bbopc"), ExtResource("26_j5wkg"), ExtResource("27_4dmjo"), ExtResource("28_6u3uj"), ExtResource("24_vugw6"), ExtResource("25_bbopc"), ExtResource("26_j5wkg"), ExtResource("27_4dmjo"), ExtResource("28_6u3uj")])
 metadata/_custom_type_script = "uid://dw3gmxr8mhk74"
