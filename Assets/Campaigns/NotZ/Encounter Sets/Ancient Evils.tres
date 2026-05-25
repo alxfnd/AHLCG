@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="EncounterSet" format=3 uid="uid://dqsd7uv7vfxaa"]
+
+[ext_resource type="Script" uid="uid://cykvvtl5uxd0s" path="res://Scripts/ResourceClasses/encounter_set.gd" id="1_h0esl"]
+[ext_resource type="Script" uid="uid://clxxbxqw7ryaa" path="res://Scripts/CardClasses/card.gd" id="2_t66od"]
+[ext_resource type="Resource" uid="uid://djytoo6peib28" path="res://Assets/CardResources/01166.tres" id="3_hpify"]
+
+[resource]
+script = ExtResource("1_h0esl")
+set_name = "Ancient Evils"
+set_cards = Array[ExtResource("2_t66od")]([ExtResource("3_hpify"), ExtResource("3_hpify"), ExtResource("3_hpify")])
+metadata/_custom_type_script = "uid://cykvvtl5uxd0s"

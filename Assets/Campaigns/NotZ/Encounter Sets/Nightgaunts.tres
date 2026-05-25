@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="EncounterSet" format=3 uid="uid://drvneut74xmmc"]
+
+[ext_resource type="Script" uid="uid://cykvvtl5uxd0s" path="res://Scripts/ResourceClasses/encounter_set.gd" id="1_rja8q"]
+[ext_resource type="Script" uid="uid://clxxbxqw7ryaa" path="res://Scripts/CardClasses/card.gd" id="2_sp5v1"]
+[ext_resource type="Resource" uid="uid://bike0dgp7nsn4" path="res://Assets/CardResources/01172.tres" id="3_hrvjb"]
+[ext_resource type="Resource" uid="uid://b3lyxdmjkf3mb" path="res://Assets/CardResources/01173.tres" id="4_7y1b4"]
+
+[resource]
+script = ExtResource("1_rja8q")
+set_name = "Nightgaunts"
+set_cards = Array[ExtResource("2_sp5v1")]([ExtResource("3_hrvjb"), ExtResource("3_hrvjb"), ExtResource("4_7y1b4"), ExtResource("4_7y1b4")])
+metadata/_custom_type_script = "uid://cykvvtl5uxd0s"

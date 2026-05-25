@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="EncounterSet" format=3 uid="uid://bxuuvslodjnuv"]
+
+[ext_resource type="Script" uid="uid://cykvvtl5uxd0s" path="res://Scripts/ResourceClasses/encounter_set.gd" id="1_1ouq4"]
+[ext_resource type="Script" uid="uid://clxxbxqw7ryaa" path="res://Scripts/CardClasses/card.gd" id="2_1npst"]
+[ext_resource type="Resource" uid="uid://xgojgn4a6ngt" path="res://Assets/CardResources/01159.tres" id="3_c6ixi"]
+
+[resource]
+script = ExtResource("1_1ouq4")
+set_name = "Rats"
+set_cards = Array[ExtResource("2_1npst")]([ExtResource("3_c6ixi"), ExtResource("3_c6ixi"), ExtResource("3_c6ixi")])
+metadata/_custom_type_script = "uid://cykvvtl5uxd0s"

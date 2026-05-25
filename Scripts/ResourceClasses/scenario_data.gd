@@ -8,5 +8,6 @@ class_name ScenarioData
 @export var scenario_act : Array[Card]
 @export var scenario_locations : Array[Card]
 @export var set_aside : Array[Card]
+@export var scenario_encounter_sets : Array[EncounterSet]
 var story_text : Array[String]
 var story_triggers

@@ -17,11 +17,19 @@ func draw_x(x : int) -> Array[Card]:
 func peek(x : int) -> Array[Card]:
 	return card_pile.slice(0, x)
 
-func add_card(card : Card, at_bottom : bool) -> void:
+func add_card(card : Card, at_bottom : bool = false) -> void:
 	if at_bottom:
 		card_pile.append(card)
 	else:
 		card_pile.insert(0, card)
+
+func add_card_multiple(cards : Array[Card], at_bottom : bool = false) -> void:
+	if at_bottom:
+		for card in cards:
+			card_pile.append(card)
+	else:
+		for card in cards:
+			card_pile.insert(0, card)
 
 func shuffle_pile() -> void:
 	card_pile.shuffle()

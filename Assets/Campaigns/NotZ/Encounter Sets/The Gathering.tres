@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="EncounterSet" format=3 uid="uid://cj34intecofw2"]
+
+[ext_resource type="Script" uid="uid://cykvvtl5uxd0s" path="res://Scripts/ResourceClasses/encounter_set.gd" id="1_34qdf"]
+[ext_resource type="Script" uid="uid://clxxbxqw7ryaa" path="res://Scripts/CardClasses/card.gd" id="2_eegyk"]
+[ext_resource type="Resource" uid="uid://m24ifrx6n2mk" path="res://Assets/CardResources/01118.tres" id="3_eaw7s"]
+[ext_resource type="Resource" uid="uid://dcdi5rqngn4x0" path="res://Assets/CardResources/01119.tres" id="4_rw0dx"]
+
+[resource]
+script = ExtResource("1_34qdf")
+set_name = "The Gathering"
+set_cards = Array[ExtResource("2_eegyk")]([ExtResource("3_eaw7s"), ExtResource("4_rw0dx")])
+metadata/_custom_type_script = "uid://cykvvtl5uxd0s"

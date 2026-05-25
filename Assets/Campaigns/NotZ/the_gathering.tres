@@ -1,9 +1,36 @@
 [gd_resource type="Resource" script_class="ScenarioData" format=3 uid="uid://28j56i8dtv1d"]
 
 [ext_resource type="Script" uid="uid://clxxbxqw7ryaa" path="res://Scripts/CardClasses/card.gd" id="1_rhiug"]
+[ext_resource type="Script" uid="uid://cykvvtl5uxd0s" path="res://Scripts/ResourceClasses/encounter_set.gd" id="2_dmy6h"]
+[ext_resource type="Resource" uid="uid://b0qwl13g6odto" path="res://Assets/CardResources/01108.tres" id="2_dqcoy"]
 [ext_resource type="Script" uid="uid://bxskjiea7em4d" path="res://Scripts/ResourceClasses/scenario_data.gd" id="2_r27vp"]
+[ext_resource type="Resource" uid="uid://d7rk8aru2guu" path="res://Assets/CardResources/01109.tres" id="3_kb0v8"]
+[ext_resource type="Resource" uid="uid://bxuuvslodjnuv" path="res://Assets/Campaigns/NotZ/Encounter Sets/Rats.tres" id="3_l2edx"]
+[ext_resource type="Resource" uid="uid://cj34intecofw2" path="res://Assets/Campaigns/NotZ/Encounter Sets/The Gathering.tres" id="3_tdo1g"]
+[ext_resource type="Resource" uid="uid://dwrfd5x3jqu2h" path="res://Assets/CardResources/01110.tres" id="4_bh4pg"]
+[ext_resource type="Resource" uid="uid://d2dsjhjqw0g2p" path="res://Assets/Campaigns/NotZ/Encounter Sets/Ghouls.tres" id="4_q4u2g"]
+[ext_resource type="Resource" uid="uid://bmyyewufikgh1" path="res://Assets/CardResources/01105.tres" id="5_hbnsr"]
+[ext_resource type="Resource" uid="uid://b6l458ykjebdr" path="res://Assets/Campaigns/NotZ/Encounter Sets/Striking Fear.tres" id="5_tdo1g"]
+[ext_resource type="Resource" uid="uid://df8qb4vflvqkq" path="res://Assets/CardResources/01106.tres" id="6_c45rq"]
+[ext_resource type="Resource" uid="uid://dqsd7uv7vfxaa" path="res://Assets/Campaigns/NotZ/Encounter Sets/Ancient Evils.tres" id="6_ickl1"]
+[ext_resource type="Resource" uid="uid://cqbkh6vpjkidb" path="res://Assets/CardResources/01107.tres" id="7_0vcyw"]
+[ext_resource type="Resource" uid="uid://0h3y71p8oefq" path="res://Assets/Campaigns/NotZ/Encounter Sets/Chilling Cold.tres" id="7_fhykf"]
+[ext_resource type="Resource" uid="uid://cd7op1xxicxu" path="res://Assets/CardResources/01104.tres" id="8_nq116"]
+[ext_resource type="Resource" uid="uid://p2sqjqth3qbi" path="res://Assets/CardResources/01116.tres" id="10_ickl1"]
+[ext_resource type="Resource" uid="uid://bhju2wfwdcx33" path="res://Assets/CardResources/01117.tres" id="11_fhykf"]
+[ext_resource type="Resource" uid="uid://cu82grc78l8wf" path="res://Assets/CardResources/01111.tres" id="16_euk6x"]
+[ext_resource type="Resource" uid="uid://cq4ifxw5o11ij" path="res://Assets/CardResources/01112.tres" id="20_x5lsr"]
+[ext_resource type="Resource" uid="uid://layoy4x74l7b" path="res://Assets/CardResources/01113.tres" id="21_881sj"]
+[ext_resource type="Resource" uid="uid://cymrjlf4hldl6" path="res://Assets/CardResources/01114.tres" id="22_f6bqe"]
+[ext_resource type="Resource" uid="uid://be3as68ldi3cc" path="res://Assets/CardResources/01115.tres" id="23_jlqqy"]
 
 [resource]
 script = ExtResource("2_r27vp")
 scenario_name = "The Gathering"
+scenario_card = Array[ExtResource("1_rhiug")]([ExtResource("8_nq116")])
+scenario_agenda = Array[ExtResource("1_rhiug")]([ExtResource("5_hbnsr"), ExtResource("6_c45rq"), ExtResource("7_0vcyw")])
+scenario_act = Array[ExtResource("1_rhiug")]([ExtResource("2_dqcoy"), ExtResource("3_kb0v8"), ExtResource("4_bh4pg")])
+scenario_locations = Array[ExtResource("1_rhiug")]([ExtResource("16_euk6x")])
+set_aside = Array[ExtResource("1_rhiug")]([ExtResource("10_ickl1"), ExtResource("11_fhykf"), ExtResource("20_x5lsr"), ExtResource("21_881sj"), ExtResource("22_f6bqe"), ExtResource("23_jlqqy")])
+scenario_encounter_sets = Array[ExtResource("2_dmy6h")]([ExtResource("3_tdo1g"), ExtResource("3_l2edx"), ExtResource("4_q4u2g"), ExtResource("5_tdo1g"), ExtResource("6_ickl1"), ExtResource("7_fhykf")])
 metadata/_custom_type_script = "uid://bxskjiea7em4d"

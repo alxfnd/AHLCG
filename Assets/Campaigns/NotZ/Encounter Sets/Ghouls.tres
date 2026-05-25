@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="EncounterSet" format=3 uid="uid://d2dsjhjqw0g2p"]
+
+[ext_resource type="Script" uid="uid://cykvvtl5uxd0s" path="res://Scripts/ResourceClasses/encounter_set.gd" id="1_ya0d1"]
+[ext_resource type="Script" uid="uid://clxxbxqw7ryaa" path="res://Scripts/CardClasses/card.gd" id="2_tx0m0"]
+[ext_resource type="Resource" uid="uid://cmfaqm3al65yl" path="res://Assets/CardResources/01160.tres" id="3_dwtch"]
+[ext_resource type="Resource" uid="uid://ctkyo6klylnyg" path="res://Assets/CardResources/01161.tres" id="4_3tim5"]
+[ext_resource type="Resource" uid="uid://bj1y4bjyvwsmp" path="res://Assets/CardResources/01162.tres" id="5_kra64"]
+
+[resource]
+script = ExtResource("1_ya0d1")
+set_name = "Ghouls"
+set_cards = Array[ExtResource("2_tx0m0")]([ExtResource("3_dwtch"), ExtResource("3_dwtch"), ExtResource("3_dwtch"), ExtResource("4_3tim5"), ExtResource("5_kra64"), ExtResource("5_kra64"), ExtResource("5_kra64")])
+metadata/_custom_type_script = "uid://cykvvtl5uxd0s"

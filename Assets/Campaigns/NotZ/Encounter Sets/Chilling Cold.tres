@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="EncounterSet" format=3 uid="uid://0h3y71p8oefq"]
+
+[ext_resource type="Script" uid="uid://cykvvtl5uxd0s" path="res://Scripts/ResourceClasses/encounter_set.gd" id="1_14w3a"]
+[ext_resource type="Script" uid="uid://clxxbxqw7ryaa" path="res://Scripts/CardClasses/card.gd" id="2_bi7x6"]
+[ext_resource type="Resource" uid="uid://bbwp73sx4pqok" path="res://Assets/CardResources/01167.tres" id="3_rdgqa"]
+[ext_resource type="Resource" uid="uid://c4lyges5k3rym" path="res://Assets/CardResources/01168.tres" id="4_l2l4m"]
+
+[resource]
+script = ExtResource("1_14w3a")
+set_name = "Chilling Cold"
+set_cards = Array[ExtResource("2_bi7x6")]([ExtResource("3_rdgqa"), ExtResource("3_rdgqa"), ExtResource("4_l2l4m"), ExtResource("4_l2l4m")])
+metadata/_custom_type_script = "uid://cykvvtl5uxd0s"

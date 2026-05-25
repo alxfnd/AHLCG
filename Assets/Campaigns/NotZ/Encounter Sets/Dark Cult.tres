@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="EncounterSet" format=3 uid="uid://d2boou4ttp6ay"]
+
+[ext_resource type="Script" uid="uid://cykvvtl5uxd0s" path="res://Scripts/ResourceClasses/encounter_set.gd" id="1_3g6vr"]
+[ext_resource type="Script" uid="uid://clxxbxqw7ryaa" path="res://Scripts/CardClasses/card.gd" id="2_pq6fu"]
+[ext_resource type="Resource" uid="uid://hmt2bd3mbo8a" path="res://Assets/CardResources/01169.tres" id="3_n75o5"]
+[ext_resource type="Resource" uid="uid://blole2bp84ujn" path="res://Assets/CardResources/01170.tres" id="4_qmxn2"]
+[ext_resource type="Resource" uid="uid://bhfqnodd5om8s" path="res://Assets/CardResources/01171.tres" id="5_bw4fg"]
+
+[resource]
+script = ExtResource("1_3g6vr")
+set_name = "Dark Cult"
+set_cards = Array[ExtResource("2_pq6fu")]([ExtResource("3_n75o5"), ExtResource("3_n75o5"), ExtResource("3_n75o5"), ExtResource("4_qmxn2"), ExtResource("5_bw4fg"), ExtResource("5_bw4fg")])
+metadata/_custom_type_script = "uid://cykvvtl5uxd0s"

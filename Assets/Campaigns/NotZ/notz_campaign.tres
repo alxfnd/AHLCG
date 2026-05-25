@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="CampaignData" format=3 uid="uid://d28t3hpdd2li2"]
+
+[ext_resource type="Script" uid="uid://cxvhdp312htbi" path="res://Scripts/ResourceClasses/campaign_data.gd" id="1_15g3h"]
+[ext_resource type="Script" uid="uid://cykvvtl5uxd0s" path="res://Scripts/ResourceClasses/encounter_set.gd" id="1_oxhxo"]
+[ext_resource type="Resource" uid="uid://crrysry23wjc1" path="res://Assets/Campaigns/NotZ/Encounter Sets/Locked Doors.tres" id="2_sf551"]
+[ext_resource type="Resource" uid="uid://dqsd7uv7vfxaa" path="res://Assets/Campaigns/NotZ/Encounter Sets/Ancient Evils.tres" id="3_bkifs"]
+[ext_resource type="Resource" uid="uid://bxuuvslodjnuv" path="res://Assets/Campaigns/NotZ/Encounter Sets/Rats.tres" id="4_dj0g6"]
+[ext_resource type="Resource" uid="uid://b6l458ykjebdr" path="res://Assets/Campaigns/NotZ/Encounter Sets/Striking Fear.tres" id="5_f468o"]
+[ext_resource type="Resource" uid="uid://0h3y71p8oefq" path="res://Assets/Campaigns/NotZ/Encounter Sets/Chilling Cold.tres" id="6_kca3a"]
+[ext_resource type="Resource" uid="uid://d2dsjhjqw0g2p" path="res://Assets/Campaigns/NotZ/Encounter Sets/Ghouls.tres" id="7_78kt6"]
+[ext_resource type="Resource" uid="uid://drvneut74xmmc" path="res://Assets/Campaigns/NotZ/Encounter Sets/Nightgaunts.tres" id="8_8khmp"]
+[ext_resource type="Resource" uid="uid://d2boou4ttp6ay" path="res://Assets/Campaigns/NotZ/Encounter Sets/Dark Cult.tres" id="9_t725a"]
+
+[resource]
+script = ExtResource("1_15g3h")
+campaign_encounter_sets = Array[ExtResource("1_oxhxo")]([ExtResource("2_sf551"), ExtResource("3_bkifs"), ExtResource("4_dj0g6"), ExtResource("5_f468o"), ExtResource("6_kca3a"), ExtResource("7_78kt6"), ExtResource("8_8khmp"), ExtResource("9_t725a")])
+metadata/_custom_type_script = "uid://cxvhdp312htbi"

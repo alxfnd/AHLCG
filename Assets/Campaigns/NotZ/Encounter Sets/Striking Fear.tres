@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="EncounterSet" format=3 uid="uid://b6l458ykjebdr"]
+
+[ext_resource type="Script" uid="uid://cykvvtl5uxd0s" path="res://Scripts/ResourceClasses/encounter_set.gd" id="1_3s0b7"]
+[ext_resource type="Script" uid="uid://clxxbxqw7ryaa" path="res://Scripts/CardClasses/card.gd" id="2_3ebol"]
+[ext_resource type="Resource" uid="uid://c0qawjyiooxd2" path="res://Assets/CardResources/01163.tres" id="3_e50tv"]
+[ext_resource type="Resource" uid="uid://dhkg8ibelurun" path="res://Assets/CardResources/01164.tres" id="4_qlv3g"]
+[ext_resource type="Resource" uid="uid://c2eblxxwanpx0" path="res://Assets/CardResources/01165.tres" id="5_j6qhl"]
+
+[resource]
+script = ExtResource("1_3s0b7")
+set_name = "Striking Fear"
+set_cards = Array[ExtResource("2_3ebol")]([ExtResource("3_e50tv"), ExtResource("3_e50tv"), ExtResource("3_e50tv"), ExtResource("4_qlv3g"), ExtResource("4_qlv3g"), ExtResource("5_j6qhl"), ExtResource("5_j6qhl")])
+metadata/_custom_type_script = "uid://cykvvtl5uxd0s"

@@ -1,6 +1,13 @@
 [gd_scene format=3 uid="uid://cql2xa064ukhr"]
 
 [ext_resource type="Script" uid="uid://dwmfuq8alw12c" path="res://Scripts/scenario_player.gd" id="1_wooia"]
+[ext_resource type="Texture2D" uid="uid://bghjrtpideemy" path="res://Assets/wallpapers/YNdMk5.jpg" id="2_wooia"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wooia"]
+size = Vector2(1256, 493)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_d66pp"]
+size = Vector2(1241, 37.25)
 
 [node name="ScenarioPlayer" type="Node2D" unique_id=1981775286]
 script = ExtResource("1_wooia")
@@ -20,9 +27,7 @@ size_flags_vertical = 0
 
 [node name="Investigator" type="CanvasLayer" parent="." unique_id=1830765011]
 
-[node name="PlayArea" type="CanvasLayer" parent="." unique_id=1599935333]
-
-[node name="PlayerHand" type="HBoxContainer" parent="PlayArea" unique_id=1004190210]
+[node name="PlayerHand" type="HBoxContainer" parent="Investigator" unique_id=1004190210]
 anchors_preset = 7
 anchor_left = 0.5
 anchor_top = 1.0
@@ -35,3 +40,24 @@ grow_horizontal = 2
 grow_vertical = 0
 size_flags_horizontal = 4
 size_flags_vertical = 8
+
+[node name="PlayArea" type="CanvasLayer" parent="." unique_id=1599935333]
+
+[node name="Backdrop" type="TextureRect" parent="." unique_id=927839130]
+modulate = Color(0.48962224, 0.48962224, 0.48962218, 1)
+offset_right = 1600.0
+offset_bottom = 899.0
+texture = ExtResource("2_wooia")
+flip_h = true
+
+[node name="CardDropArea" type="Area2D" parent="." unique_id=1315901854]
+
+[node name="CardDropCollisionArea" type="CollisionShape2D" parent="CardDropArea" unique_id=1118711140]
+position = Vector2(616, 236.5)
+shape = SubResource("RectangleShape2D_wooia")
+
+[node name="CardReturnArea" type="Area2D" parent="." unique_id=35376835]
+
+[node name="CardReturnCollisionArea" type="CollisionShape2D" parent="CardReturnArea" unique_id=747427302]
+position = Vector2(612, 689.375)
+shape = SubResource("RectangleShape2D_d66pp")

@@ -1,0 +1,37 @@
+[gd_resource type="Resource" script_class="StarterDeck" format=3 uid="uid://d3fg3ulvk8u5s"]
+
+[ext_resource type="Script" uid="uid://clxxbxqw7ryaa" path="res://Scripts/CardClasses/card.gd" id="1_b5s0k"]
+[ext_resource type="Resource" uid="uid://bqdo8agas2ajq" path="res://Assets/CardResources/01006.tres" id="2_6ol8m"]
+[ext_resource type="Script" uid="uid://dw3gmxr8mhk74" path="res://Scripts/ResourceClasses/starter_deck.gd" id="2_v42sd"]
+[ext_resource type="Resource" uid="uid://jltkwqkun03e" path="res://Assets/CardResources/01007.tres" id="3_qv3hb"]
+[ext_resource type="Resource" uid="uid://cpl6r3iy4kx1a" path="res://Assets/CardResources/01016.tres" id="4_d65kl"]
+[ext_resource type="Resource" uid="uid://b83ljmd3733df" path="res://Assets/CardResources/01017.tres" id="5_2qd06"]
+[ext_resource type="Resource" uid="uid://cqyf550gjpf3j" path="res://Assets/CardResources/01018.tres" id="6_b7wf8"]
+[ext_resource type="Resource" uid="uid://pg3xddumtt76" path="res://Assets/CardResources/01019.tres" id="7_0v6c2"]
+[ext_resource type="Resource" uid="uid://bdbvcw5bh1x5d" path="res://Assets/CardResources/01020.tres" id="8_g2fi0"]
+[ext_resource type="Resource" uid="uid://b1kxseqh2veq1" path="res://Assets/CardResources/01021.tres" id="9_ypl8a"]
+[ext_resource type="Resource" uid="uid://ctdekxbwmbgxy" path="res://Assets/CardResources/01022.tres" id="10_5d2mc"]
+[ext_resource type="Resource" uid="uid://cmph7simi50j4" path="res://Assets/CardResources/01023.tres" id="11_sxnwi"]
+[ext_resource type="Resource" uid="uid://b6bnj43chea20" path="res://Assets/CardResources/01024.tres" id="12_esvks"]
+[ext_resource type="Resource" uid="uid://dtotje6qgocir" path="res://Assets/CardResources/01025.tres" id="13_rr5fs"]
+[ext_resource type="Resource" uid="uid://bhwwjabqsovtq" path="res://Assets/CardResources/01030.tres" id="14_g8gof"]
+[ext_resource type="Resource" uid="uid://br284kaif2dhi" path="res://Assets/CardResources/01031.tres" id="15_h8q4i"]
+[ext_resource type="Resource" uid="uid://emqq33xrcv5o" path="res://Assets/CardResources/01032.tres" id="16_1wiu3"]
+[ext_resource type="Resource" uid="uid://cxglc7tonyy2e" path="res://Assets/CardResources/01033.tres" id="17_770dl"]
+[ext_resource type="Resource" uid="uid://cpalvghm8iiv" path="res://Assets/CardResources/01034.tres" id="18_rlwn6"]
+[ext_resource type="Resource" uid="uid://co0dcr8dooppk" path="res://Assets/CardResources/01035.tres" id="19_widt8"]
+[ext_resource type="Resource" uid="uid://5ehliuq38dwx" path="res://Assets/CardResources/01036.tres" id="20_mxhrn"]
+[ext_resource type="Resource" uid="uid://drxnelrulxop3" path="res://Assets/CardResources/01037.tres" id="21_33s2a"]
+[ext_resource type="Resource" uid="uid://cqw01ga03ly8y" path="res://Assets/CardResources/01038.tres" id="22_hg74i"]
+[ext_resource type="Resource" uid="uid://echw0hjrgxli" path="res://Assets/CardResources/01039.tres" id="23_oysll"]
+[ext_resource type="Resource" uid="uid://b816747vqispa" path="res://Assets/CardResources/01086.tres" id="24_vugw6"]
+[ext_resource type="Resource" uid="uid://d3w5sfjg7qogr" path="res://Assets/CardResources/01087.tres" id="25_bbopc"]
+[ext_resource type="Resource" uid="uid://b5vnhit82rtpj" path="res://Assets/CardResources/01088.tres" id="26_j5wkg"]
+[ext_resource type="Resource" uid="uid://dii0j5cq77p4p" path="res://Assets/CardResources/01089.tres" id="27_4dmjo"]
+[ext_resource type="Resource" uid="uid://bjabuj5coqnqs" path="res://Assets/CardResources/01092.tres" id="28_6u3uj"]
+
+[resource]
+script = ExtResource("2_v42sd")
+investigator_name = "Roland Banks"
+investigator_deck = Array[ExtResource("1_b5s0k")]([ExtResource("2_6ol8m"), ExtResource("3_qv3hb"), ExtResource("4_d65kl"), ExtResource("5_2qd06"), ExtResource("6_b7wf8"), ExtResource("7_0v6c2"), ExtResource("8_g2fi0"), ExtResource("9_ypl8a"), ExtResource("10_5d2mc"), ExtResource("11_sxnwi"), ExtResource("12_esvks"), ExtResource("13_rr5fs"), ExtResource("14_g8gof"), ExtResource("15_h8q4i"), ExtResource("16_1wiu3"), ExtResource("17_770dl"), ExtResource("18_rlwn6"), ExtResource("19_widt8"), ExtResource("20_mxhrn"), ExtResource("21_33s2a"), ExtResource("22_hg74i"), ExtResource("23_oysll"), ExtResource("24_vugw6"), ExtResource("25_bbopc"), ExtResource("26_j5wkg"), ExtResource("27_4dmjo"), ExtResource("28_6u3uj"), ExtResource("24_vugw6"), ExtResource("25_bbopc"), ExtResource("26_j5wkg"), ExtResource("27_4dmjo"), ExtResource("28_6u3uj")])
+metadata/_custom_type_script = "uid://dw3gmxr8mhk74"
