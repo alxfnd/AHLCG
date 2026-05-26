@@ -10,5 +10,5 @@ var spend_exp : int = 0
 
 func load_deck() -> CardPile:
 	var new_deck = CardPile.new()
-	new_deck.add_cards(new_deck)
+	new_deck.card_pile = investigator_deck
 	return new_deck

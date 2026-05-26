@@ -1,7 +1,10 @@
 [gd_scene format=3 uid="uid://cql2xa064ukhr"]
 
-[ext_resource type="Script" uid="uid://dwmfuq8alw12c" path="res://Scripts/scenario_player.gd" id="1_wooia"]
+[ext_resource type="Script" uid="uid://dwmfuq8alw12c" path="res://Scripts/scenario_player.gd" id="1_d66pp"]
+[ext_resource type="Script" uid="uid://c4bd2fpcov36v" path="res://Scripts/investigator_area.gd" id="2_e1wps"]
+[ext_resource type="Script" uid="uid://ddv4f6rr5ayqv" path="res://Scripts/scenario_area.gd" id="2_tiyi3"]
 [ext_resource type="Texture2D" uid="uid://bghjrtpideemy" path="res://Assets/wallpapers/YNdMk5.jpg" id="2_wooia"]
+[ext_resource type="Resource" uid="uid://d3fg3ulvk8u5s" path="res://Assets/Investigators/StarterDecks/roland_banks.tres" id="3_e1wps"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_wooia"]
 size = Vector2(1256, 493)
@@ -10,11 +13,13 @@ size = Vector2(1256, 493)
 size = Vector2(1241, 37.25)
 
 [node name="ScenarioPlayer" type="Node2D" unique_id=1981775286]
-script = ExtResource("1_wooia")
+script = ExtResource("1_d66pp")
 
-[node name="ScenarioBoard" type="CanvasLayer" parent="." unique_id=1696571432]
+[node name="ScenarioArea" type="CanvasLayer" parent="." unique_id=1696571432]
+layer = 2
+script = ExtResource("2_tiyi3")
 
-[node name="HBoxContainer" type="HBoxContainer" parent="ScenarioBoard" unique_id=1316911502]
+[node name="HBoxContainer" type="HBoxContainer" parent="ScenarioArea" unique_id=1316911502]
 anchors_preset = 5
 anchor_left = 0.5
 anchor_right = 0.5
@@ -25,9 +30,12 @@ grow_horizontal = 2
 size_flags_horizontal = 4
 size_flags_vertical = 0
 
-[node name="Investigator" type="CanvasLayer" parent="." unique_id=1830765011]
+[node name="InvestigatorArea" type="CanvasLayer" parent="." unique_id=1830765011]
+layer = 2
+script = ExtResource("2_e1wps")
+player_investigator = ExtResource("3_e1wps")
 
-[node name="PlayerHand" type="HBoxContainer" parent="Investigator" unique_id=1004190210]
+[node name="PlayerHand" type="HBoxContainer" parent="InvestigatorArea" unique_id=1004190210]
 anchors_preset = 7
 anchor_left = 0.5
 anchor_top = 1.0
@@ -41,23 +49,87 @@ grow_vertical = 0
 size_flags_horizontal = 4
 size_flags_vertical = 8
 
+[node name="DrawCard" type="Button" parent="InvestigatorArea" unique_id=1523380296]
+anchors_preset = -1
+offset_left = 990.0
+offset_top = 464.0
+offset_right = 1147.0
+offset_bottom = 505.0
+text = "Draw"
+
+[node name="DrawPile" type="ColorRect" parent="InvestigatorArea" unique_id=1354038462]
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -255.0
+offset_top = -176.0
+offset_right = -152.0
+offset_bottom = -13.0
+grow_horizontal = 0
+grow_vertical = 0
+
+[node name="DrawCount" type="Label" parent="InvestigatorArea/DrawPile" unique_id=1128935154]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -0.5
+offset_top = -11.5
+offset_right = 0.5
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.067437746, 0.06743774, 0.06743772, 1)
+
+[node name="DiscardPile" type="ColorRect" parent="InvestigatorArea" unique_id=679668109]
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -114.0
+offset_top = -175.0
+offset_right = -3.0
+offset_bottom = -16.0
+grow_horizontal = 0
+grow_vertical = 0
+color = Color(5.77569e-06, 0.7679593, 0.7701529, 1)
+
+[node name="DiscardCount" type="Label" parent="InvestigatorArea/DiscardPile" unique_id=144149974]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
 [node name="PlayArea" type="CanvasLayer" parent="." unique_id=1599935333]
 
 [node name="Backdrop" type="TextureRect" parent="." unique_id=927839130]
+visible = false
 modulate = Color(0.48962224, 0.48962224, 0.48962218, 1)
 offset_right = 1600.0
 offset_bottom = 899.0
+scale = Vector2(0.78, 0.78)
 texture = ExtResource("2_wooia")
 flip_h = true
 
 [node name="CardDropArea" type="Area2D" parent="." unique_id=1315901854]
+visible = false
 
 [node name="CardDropCollisionArea" type="CollisionShape2D" parent="CardDropArea" unique_id=1118711140]
 position = Vector2(616, 236.5)
 shape = SubResource("RectangleShape2D_wooia")
 
 [node name="CardReturnArea" type="Area2D" parent="." unique_id=35376835]
+visible = false
 
 [node name="CardReturnCollisionArea" type="CollisionShape2D" parent="CardReturnArea" unique_id=747427302]
-position = Vector2(612, 689.375)
+position = Vector2(616, 672)
 shape = SubResource("RectangleShape2D_d66pp")
+
+[connection signal="pressed" from="InvestigatorArea/DrawCard" to="InvestigatorArea" method="_on_draw_card_pressed"]

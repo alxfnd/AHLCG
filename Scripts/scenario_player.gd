@@ -1,21 +1,38 @@
 extends Node2D
 
-@onready var player_hand = $PlayArea/PlayerHand
-
-var card : PackedScene = preload("res://Scenes/card_ui.tscn")
+var current_scenario : ScenarioData
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	var new_card = card.instantiate()
-	new_card.load_card("01001")
-	$ScenarioBoard/HBoxContainer.add_child(new_card)
-	
-	#TODO: Remove testing code
-	#visual testing add 5 cards to hand
-	var test_x = 0
-	while test_x != 5:
-		print("new card")
-		test_x += 1
-		var player_card = card.instantiate()
-		player_card.load_card("0102%s" % test_x)
-		player_hand.add_child(player_card)
+	load_new_scenario(load("res://Assets/Campaigns/NotZ/the_gathering.tres"))
+
+func load_new_scenario(_scenario_data : ScenarioData):
+	pass
+
+func place_location():
+	pass
+
+func place_investigator():
+	pass
+
+func place_enemy():
+	pass
+
+func load_agenda():
+	pass
+
+func load_act():
+	pass
+
+func load_scenario_card():
+	pass
+
+func load_story_card():
+	pass
+
+#Story triggers are set, with queued events. Actions emit signals which the scenario player detects and the story triggers listen
+func set_story_triggers():
+	pass
+
+func update_story_triggers():
+	pass
